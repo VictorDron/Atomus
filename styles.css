@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #02010a 0%, #000 100%);
+  font-family: Arial, sans-serif;
+}
+
+#info {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  z-index: 10;
+  user-select: none;
+  -webkit-user-select: none;
+}
